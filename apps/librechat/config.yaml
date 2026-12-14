@@ -20,7 +20,7 @@ data:
       custom:
         - name: "OpenRouter"
           apiKey: "${OPENROUTER_KEY}"
-          baseURL: "https://openrouter.ai/api/v1"
+          baseURL: "https://eu.openrouter.ai/api/v1"
           models:
             default: ["z-ai/glm-5.3-flash"]
             fetch: true
